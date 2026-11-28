@@ -45,3 +45,7 @@ $RECYCLE.BIN/
 Network Trash Folder
 Temporary Items
 .apdisk
+# Storage Web hero background: UI asset, not library content (canonical copy
+# lives in /usbpool/storage-web/web/, outside this repo; never push it).
+hero-background.jpg
+hero-bg.jpg
